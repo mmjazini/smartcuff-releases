@@ -1,10 +1,10 @@
 {
-  "schema": 1,
-  "version": "v3.2.140",
-  "published": "2026-11-15",
-  "installer_url": "https://github.com/mmjazini/smartcuff-releases/releases/download/v3.2.140/SmartCuff_Setup.exe",
-  "sha256": "82892876fd7a7a14753cd9949f3ca1b7cd09f9b3a845683e4dac54815d023c72",
-  "size_bytes": 93083136,
-  "notes_url": "https://github.com/mmjazini/smartcuff-releases/releases/tag/v3.2.140",
-  "notes": "Compiled Valinor operator application. Removes reviewed legacy engineering source while preserving calibration, recordings and logs."
+    "schema":  1,
+    "version":  "v3.2.145",
+    "published":  "2026-12-05",
+    "installer_url":  "https://github.com/mmjazini/smartcuff-releases/releases/download/v3.2.145/SmartCuff_Setup.exe",
+    "sha256":  "f0e253f39dcbb9e1ca61d777e8862295bf91f2249c5091a02f2a24087eba3f28",
+    "size_bytes":  93456684,
+    "notes_url":  "https://github.com/mmjazini/smartcuff-releases/releases/tag/v3.2.145",
+    "notes":  "Smart Cuff Valinor v3.2.145_G\n\nValinor now includes independent Arduino and NI-DAQ live viewing, automatic late connection/reconnection, linked plot zoom and live-follow controls, a recording library, recording/source-health status and background PDF generation. Explicit Disconnect and Stop View remain respected.\n\nStartup and updates show progress and retain diagnostic logs. The compiled installer verifies its upload safety boundary and clean shutdown. Offline use does not require Git, Python or NI-DAQmx; NI acquisition needs the separately installed NI driver.\n\nThe Max 80-220 preset menu, gauge44 control firmware, existing calibration/tuning and logo are unchanged by this GUI update. Gauge44 does not provide Default\u0027s custom standalone preset library or newer device firmware lock. The existing measured gauge deflation-rate shortfall remains; this release makes no improved pressure-control accuracy claim.\n\nUse this installer for the Valinor branch. Default uses its separate v3.1 feed."
 }
